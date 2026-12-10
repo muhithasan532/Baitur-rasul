@@ -124,15 +124,6 @@ const HOME: SeedPage = {
       },
     },
     {
-      type: "programs",
-      config: { limit: 6 },
-      content: {
-        bn: { heading: "শিক্ষা কার্যক্রম", subheading: "মাদানী নেসাব অনুসরণে কিতাব বিভাগ।", viewAllLabel: "সব কার্যক্রম" },
-        en: { heading: "Educational programs", subheading: "A Kitab division following the Madani Nesab.", viewAllLabel: "All programs" },
-        ar: { heading: "البرامج التعليمية", subheading: "قسم الكتب على النِّصاب المدني.", viewAllLabel: "جميع البرامج" },
-      },
-    },
-    {
       type: "features",
       content: {
         bn: { heading: "কেন বাইতুর রাসূল", subheading: "প্রতিষ্ঠানের প্রকাশিত তথ্যের ভিত্তিতে।", items: [{ title: "মাদানী নেসাব", text: "মাদরাসাতুল মাদীনাহ (হযরতপুর, কেরানীগঞ্জ)-এর সর্বাত্মক অনুসরণে শিক্ষা ও তারবিয়ত।" }, { title: "আবাসিক পরিবেশ", text: "শতভাগ আবাসিক ব্যবস্থা; তালীম ও তারবিয়ত একই পরিবেশে।" }, { title: "সংগঠিত পরিচালনা", text: "মজলিসে শুরা ও মজলিসে আমেলার মাধ্যমে প্রতিষ্ঠান পরিচালিত হয়।" }, { title: "নিয়মিত পরীক্ষা ও তারাক্কী", text: "দুই পর্বে চূড়ান্ত পরীক্ষা এবং অধ্যায়ভিত্তিক মৌখিক ও লিখিত মূল্যায়ন।" }] },
